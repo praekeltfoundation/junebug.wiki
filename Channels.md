@@ -5,7 +5,7 @@ The following types are supported as channels (`--channels alias:python_path`) i
 
 # Tested in Production
 
-* Vumi Go bridge (`vumigo:vumi.transports.vumi_bridge.GoConversationTransport`)
+* Vumi Go bridge (`vumigo:vumi.transports.vumi_bridge.GoConversationTransport`) example: [Vumi Go Bridge](VumiGoBridge)
 
 
 # Available
