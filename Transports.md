@@ -1,13 +1,18 @@
 # Status
 
+The following transports are supported as channels (`--channels alias:python_path`) in Junebug
+
+
 # Tested in Production
 
-* Vumi Go bridge
+* Vumi Go bridge (`vumigo:vumi.transports.vumi_bridge.GoConversationTransport`)
 
 
 # Available
 
-* SMPP
+## Generic and IP-based
+
+* SMPP (`smpp:vumi.transports.smpp.SmppTransceiverTransport`)
 * SSMI
 * HTTP RPC
 * Mxit
@@ -21,7 +26,11 @@
 * Dev Null
 * Vumi HTTP API Transport
 * Old Vumi HTTP Transport
-* Transports for specific aggregators
+* Facebook Messenger (`facebook:vxmessenger.transport.MessengerTransport`)
+* WhatsApp (`whatsapp:vxyowsup.whatsapp.WhatsAppTransport`)
+
+## Transports for specific aggregators
+
 * Airtel
 * Apposit
 * Cellulant
