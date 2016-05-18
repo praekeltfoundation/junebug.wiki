@@ -1,6 +1,6 @@
 # Status
 
-The following transports are supported as channels (`--channels alias:python_path`) in Junebug
+The following types are supported as channels (`--channels alias:python_path`) in Junebug
 
 
 # Tested in Production
