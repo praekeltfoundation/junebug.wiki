@@ -9,6 +9,7 @@ The following types are supported as channels (`--channels alias:python_path`) i
 * BlastSMS Botswana USSD (`blastsms:vxblastsms.ussd.BlastSMSUssdTransport`) example: [BlastSMSUSSD](BlastSMSUSSD)
 * SMPP (`smpp:vumi.transports.smpp.SmppTransceiverTransport`) example: [SMPP](SMPP)
 * Facebook Messenger (`facebook:vxmessenger.transport.MessengerTransport`) example: [Facebook Messenger](FacebookMessenger)
+* AAT USSD (`aat:vxaat.ussd.AatUssdTransport`) example: [AAT USSD](AATUSSD)
 
 # Available
 
